@@ -1,0 +1,13 @@
+contrast	null	input	shift_m	calls_reported	calls_est_asis	calls_est_centred	calls_est_centred_filtered	gain_frac_centred_filtered	uninformative_frac
+MCF10A_vs_MDAMB231	real	window	-0.29	649	842	622	662	0.42	0.21
+MCF10A_vs_MDAMB231	real	feature	0.39	19398	19710	14356	14998	0.4	0.046
+MCF10A_vs_MDAMB231	real	gene	0.52	28694	27890	21354	21514	0.36	0.006
+MCF10A_vs_MDAMB231	mock_balanced	window	-0.02	0	0	0	0		0.069
+MCF10A_vs_MDAMB231	mock_balanced	feature	0.04	0	0	0	0		0.004
+MCF10A_vs_MDAMB231	mock_balanced	gene	0.04	0	0	0	0		0.0
+MDAMB436_vs_SUM149	real	window	-0.02	1356	1316	1335	1355	0.44	0.069
+MDAMB436_vs_SUM149	real	feature	-0.07	4359	3468	3329	3349	0.52	0.018
+MDAMB436_vs_SUM149	real	gene	-0.15	6129	5043	4883	4883	0.58	0.002
+MDAMB436_vs_SUM149	mock_balanced	window	0.03	0	0	0	0		0.036
+MDAMB436_vs_SUM149	mock_balanced	feature	0.02	0	0	0	0		0.003
+MDAMB436_vs_SUM149	mock_balanced	gene	0.02	0	0	0	0		0.0

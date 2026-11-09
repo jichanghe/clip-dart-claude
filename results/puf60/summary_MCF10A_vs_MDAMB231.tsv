@@ -1,0 +1,7 @@
+contrast	input_level	windows	p_lt_05	p_lt_01	calls_padj_005	calls_padj_01	frac_gain	median_dispersion
+real	window	840350	0.0382	0.0122	649	1041	0.18	0.138
+real	feature	840352	0.1343	0.0607	19398	32876	0.73	0.063
+real	gene	840353	0.148	0.071	28694	46155	0.77	0.062
+mock_balanced	window	840349	0.0022	0.0	0	0		0.266
+mock_balanced	feature	840346	0.0021	0.0	0	0		0.246
+mock_balanced	gene	840336	0.0009	0.0	0	0		0.244

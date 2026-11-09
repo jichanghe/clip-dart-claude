@@ -1,0 +1,52 @@
+{
+ "replicate_difference_correlation": {
+  "DMSO": {
+   "n": 53,
+   "window_IN_vs_rest_IN": 0.517827748139598,
+   "window_IP_vs_window_IN": 0.5403645630326179
+  },
+  "10R": {
+   "n": 95,
+   "window_IN_vs_rest_IN": 0.19858526198196821,
+   "window_IP_vs_window_IN": 0.2874664992267214
+  }
+ },
+ "omega2_input_window_vs_rest": {
+  "omega2": 0.15481657396417453,
+  "omega2_raw": 0.15481657396417453,
+  "se": 0.0036785764025972297,
+  "n_used": 15764
+ },
+ "omega2_IP_vs_input_window": {
+  "omega2": 0.1219382598376744,
+  "omega2_raw": 0.1219382598376744,
+  "se": 0.008123825718040899,
+  "n_used": 11274
+ },
+ "dispersion_trend": {
+  "n_windows": 5163,
+  "mean_10": {
+   "IP": 0.1331392294971345,
+   "IN": 0.2704245907536904
+  },
+  "mean_30": {
+   "IP": 0.22225982583359308,
+   "IN": 0.2613730643062756
+  },
+  "mean_100": {
+   "IP": 0.3927122215706038,
+   "IN": 0.25820503004968043
+  },
+  "mean_300": {
+   "IP": 0.498195929170007,
+   "IN": 0.2572998774049389
+  }
+ },
+ "naive_window_vs_rest_input": {
+  "n": 1898,
+  "mean_z2": 0.4891478856806994,
+  "median_z2": 0.18171959497913814,
+  "note": "mean 1 / median 0.455 expected under independence and no heterogeneity"
+ },
+ "contrast_weight_2v2": 0.9999999999999994
+}

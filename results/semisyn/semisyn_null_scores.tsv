@@ -1,0 +1,14 @@
+contrast	seed	method	n	n_db	auroc	auprc	calls_0.05	fdp_0.05	tpr_0.05	sign_err_0.05	calls_0.1	fdp_0.1	tpr_0.1	sign_err_0.1	fcr_clean_null	p01_clean_null	fcr_feature_decoy	p01_feature_decoy	fcr_window_decoy	p01_window_decoy	fcr_expr_change	p01_expr_change
+all4	s1	dart	96026	0			10	1.0		0.0	12	1.0		0.0	0.00012496615499968757	0.004842438506237894						
+all4	s1	dart_feat	96026	0			0	0.0		0.0	0	0.0		0.0	0.0	0.0025513923312436215						
+all4	s1	dart_feat_pc	96026	0			1426	1.0		0.0	1960	1.0		0.0	0.020411138649948972	0.03412617416116469						
+all4	s1	dart_robust_t	96026	0			8	1.0		0.0	11	1.0		0.0	0.00011455230874971362	0.004477953887488805						
+all4	s1	dart_robust_t_indep	96026	0			0	0.0		0.0	0	0.0		0.0	0.0	0.002738841563743153						
+all4	s1	deseq2_int_paired	96026	0			0	0.0		0.0	0	0.0		0.0	0.0	8.331076999979172e-05						
+all4	s1	dewseq	96026	0			0	0.0		0.0	0	0.0		0.0	0.0	0.00021869077124945328						
+all4	s1	edger_int	96026	0			0	0.0		0.0	0	0.0		0.0	0.0	0.0018328369399954179						
+all4	s1	flipper_INf	96026	0			0	0.0		0.0	0	0.0		0.0	0.0	0.001551663091246121						
+all4	s1	flipper_INg	96026	0			0	0.0		0.0	0	0.0		0.0	0.0	0.0019473892487451316						
+all4	s1	nbglm_feature	96026	0			0	0.0		0.0	0	0.0		0.0	0.0	0.0001874492324995314						
+all4	s1	nbglm_gene	96026	0			0	0.0		0.0	0	0.0		0.0	0.0	9.37246162497657e-05						
+all4	s1	nbglm_window	96026	0			0	0.0		0.0	0	0.0		0.0	0.0	0.0003748984649990628						

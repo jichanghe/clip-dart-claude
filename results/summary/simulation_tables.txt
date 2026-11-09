@@ -1,0 +1,182 @@
+# Simulation summary (mean over replicates; sd in simulation_summary.tsv)
+
+
+## Baseline (n=3) (`baseline_n3`)
+
+           method  n_reps  fdp_0.1_mean  tpr_0.1_mean  fdp_0.05_mean  tpr_0.05_mean  auroc_mean  auprc_mean  null_p_lt_0.05_mean  null_iso_p_lt_0.01_mean  null_noniso_p_lt_0.01_mean  rmse_db_mean  any_fp_0.1_mean  fp_0.1_mean
+             dart       8         0.181         0.247          0.128          0.182       0.843       0.478                0.041                    0.047                       0.008         0.808             1.00       28.875
+       dart_indep       8         0.074         0.044          0.054          0.023       0.837       0.426                0.018                    0.022                       0.002         0.808             0.75        1.875
+      dart_wprior       8         0.197         0.241          0.120          0.177       0.841       0.467                0.042                    0.051                       0.008         0.812             1.00       31.625
+        dart_gene       8         0.343         0.274          0.295          0.215       0.839       0.410                0.051                    0.106                       0.011         0.822             1.00       75.625
+      dart_window       8         0.117         0.069          0.077          0.045       0.720       0.268                0.032                    0.008                       0.006         1.541             1.00        4.750
+    dart_deseq2eb       8         0.259         0.322          0.180          0.271       0.848       0.500                0.047                    0.057                       0.011         0.809             1.00       59.250
+        deseq2_ip       8         0.685         0.381          0.654          0.307       0.791       0.244                0.105                    0.217                       0.040         0.983             1.00      440.375
+         edger_ip       8         0.677         0.294          0.644          0.208       0.784       0.229                0.114                    0.218                       0.041         0.975             1.00      329.625
+       deseq2_int       8         0.064         0.030          0.020          0.016       0.740       0.284                0.024                    0.005                       0.004         1.201             0.75        1.125
+deseq2_int_paired       8         0.094         0.089          0.074          0.058       0.741       0.320                0.025                    0.007                       0.004         1.170             1.00        4.875
+        edger_int       8         0.000         0.005          0.000          0.002       0.735       0.253                0.031                    0.009                       0.005         1.319             0.00        0.000
+           dewseq       8         0.069         0.027          0.019          0.017       0.604       0.214                0.029                    0.006                       0.004         1.201             0.75        1.250
+      flipper_INg       8         0.344         0.217          0.296          0.156       0.830       0.383                0.062                    0.099                       0.015         0.778             1.00       61.000
+      flipper_INf       8         0.203         0.163          0.154          0.110       0.801       0.378                0.047                    0.030                       0.011         0.898             1.00       21.875
+
+## n=2 (`n2`)
+
+           method  n_reps  fdp_0.1_mean  tpr_0.1_mean  fdp_0.05_mean  tpr_0.05_mean  auroc_mean  auprc_mean  null_p_lt_0.05_mean  null_iso_p_lt_0.01_mean  null_noniso_p_lt_0.01_mean  rmse_db_mean  any_fp_0.1_mean  fp_0.1_mean
+             dart       5         0.164         0.118          0.144          0.078       0.793       0.372                0.036                    0.030                       0.007         1.000              1.0         12.0
+       dart_indep       5         0.029         0.006          0.000          0.002       0.788       0.327                0.015                    0.012                       0.002         1.000              0.2          0.2
+      dart_wprior       5         0.203         0.118          0.130          0.075       0.791       0.360                0.037                    0.040                       0.007         1.007              1.0         15.4
+        dart_gene       5         0.304         0.134          0.293          0.089       0.790       0.331                0.042                    0.073                       0.009         1.010              1.0         30.4
+      dart_window       5         0.144         0.020          0.062          0.008       0.661       0.194                0.029                    0.003                       0.005         1.841              0.8          2.0
+    dart_deseq2eb       5         0.229         0.202          0.167          0.147       0.802       0.408                0.035                    0.042                       0.008         1.000              1.0         31.6
+        deseq2_ip       5         0.656         0.227          0.624          0.185       0.752       0.226                0.078                    0.168                       0.027         1.142              1.0        227.4
+         edger_ip       5         0.636         0.139          0.607          0.074       0.739       0.201                0.099                    0.198                       0.031         1.144              1.0        141.4
+       deseq2_int       5         0.022         0.004          0.000          0.001       0.691       0.227                0.017                    0.004                       0.002         1.469              0.2          0.2
+deseq2_int_paired       5         0.159         0.034          0.117          0.016       0.690       0.247                0.018                    0.006                       0.003         1.439              1.0          3.2
+        edger_int       5         0.000         0.001          0.000          0.000       0.678       0.189                0.028                    0.006                       0.005         1.677              0.0          0.0
+           dewseq       5         0.000         0.004          0.000          0.000       0.591       0.185                0.020                    0.003                       0.002         1.469              0.0          0.0
+      flipper_INg       5         0.400         0.155          0.315          0.119       0.787       0.314                0.064                    0.095                       0.016         0.934              1.0         53.6
+      flipper_INf       5         0.296         0.110          0.209          0.076       0.751       0.298                0.048                    0.022                       0.011         1.102              1.0         24.0
+
+## n=4 (`n4`)
+
+           method  n_reps  fdp_0.1_mean  tpr_0.1_mean  fdp_0.05_mean  tpr_0.05_mean  auroc_mean  auprc_mean  null_p_lt_0.05_mean  null_iso_p_lt_0.01_mean  null_noniso_p_lt_0.01_mean  rmse_db_mean  any_fp_0.1_mean  fp_0.1_mean
+             dart       5         0.161         0.342          0.105          0.282       0.863       0.547                0.042                    0.053                       0.008         0.781              1.0         33.8
+       dart_indep       5         0.074         0.110          0.053          0.071       0.860       0.501                0.019                    0.024                       0.002         0.781              1.0          4.6
+      dart_wprior       5         0.183         0.333          0.122          0.270       0.862       0.533                0.043                    0.061                       0.009         0.787              1.0         38.4
+        dart_gene       5         0.346         0.373          0.296          0.318       0.859       0.470                0.054                    0.154                       0.012         0.797              1.0         99.4
+      dart_window       5         0.125         0.117          0.070          0.080       0.763       0.332                0.036                    0.007                       0.007         1.502              1.0          8.6
+    dart_deseq2eb       5         0.239         0.403          0.174          0.351       0.866       0.557                0.049                    0.065                       0.012         0.781              1.0         63.6
+        deseq2_ip       5         0.730         0.479          0.694          0.412       0.810       0.262                0.127                    0.261                       0.056         0.923              1.0        654.2
+         edger_ip       5         0.720         0.417          0.684          0.332       0.808       0.251                0.130                    0.259                       0.054         0.918              1.0        543.2
+       deseq2_int       5         0.060         0.060          0.033          0.039       0.782       0.345                0.027                    0.003                       0.004         1.053              0.6          2.0
+deseq2_int_paired       5         0.141         0.129          0.077          0.100       0.777       0.368                0.030                    0.004                       0.005         1.009              1.0         10.6
+        edger_int       5         0.030         0.022          0.000          0.016       0.777       0.311                0.032                    0.004                       0.005         1.178              0.2          0.6
+           dewseq       5         0.082         0.058          0.029          0.039       0.630       0.264                0.031                    0.004                       0.004         1.053              1.0          2.6
+      flipper_INg       5         0.312         0.298          0.261          0.236       0.853       0.454                0.063                    0.124                       0.013         0.698              1.0         68.4
+      flipper_INf       5         0.198         0.213          0.152          0.160       0.835       0.446                0.048                    0.037                       0.010         0.789              1.0         26.6
+
+## No within-gene substrate shifts (`no_isoform_shift`)
+
+           method  n_reps  fdp_0.1_mean  tpr_0.1_mean  fdp_0.05_mean  tpr_0.05_mean  auroc_mean  auprc_mean  null_p_lt_0.05_mean  null_iso_p_lt_0.01_mean  null_noniso_p_lt_0.01_mean  rmse_db_mean  any_fp_0.1_mean  fp_0.1_mean
+             dart       5         0.134         0.267          0.096          0.221       0.840       0.509                0.038                      NaN                       0.008         0.807              1.0         21.4
+       dart_indep       5         0.015         0.065          0.011          0.029       0.836       0.462                0.016                      NaN                       0.002         0.807              0.4          0.6
+      dart_wprior       5         0.131         0.267          0.096          0.221       0.840       0.509                0.038                      NaN                       0.008         0.807              1.0         20.8
+        dart_gene       5         0.135         0.268          0.096          0.221       0.840       0.509                0.038                      NaN                       0.008         0.807              1.0         21.6
+      dart_window       5         0.110         0.072          0.052          0.043       0.710       0.271                0.033                      NaN                       0.006         1.570              1.0          4.6
+    dart_deseq2eb       5         0.203         0.344          0.137          0.287       0.847       0.530                0.043                      NaN                       0.010         0.807              1.0         45.2
+        deseq2_ip       5         0.636         0.355          0.601          0.287       0.794       0.290                0.093                      NaN                       0.040         0.926              1.0        324.6
+         edger_ip       5         0.604         0.248          0.548          0.167       0.787       0.270                0.100                      NaN                       0.038         0.929              1.0        198.0
+       deseq2_int       5         0.026         0.037          0.000          0.024       0.731       0.288                0.024                      NaN                       0.003         1.186              0.4          0.6
+deseq2_int_paired       5         0.117         0.082          0.079          0.057       0.731       0.315                0.025                      NaN                       0.004         1.169              1.0          5.6
+        edger_int       5         0.000         0.003          0.000          0.000       0.727       0.251                0.031                      NaN                       0.005         1.335              0.0          0.0
+           dewseq       5         0.068         0.028          0.018          0.017       0.601       0.213                0.029                      NaN                       0.004         1.186              0.8          1.2
+      flipper_INg       5         0.174         0.204          0.112          0.153       0.833       0.453                0.050                      NaN                       0.012         0.734              1.0         22.6
+      flipper_INf       5         0.136         0.146          0.072          0.106       0.798       0.403                0.043                      NaN                       0.009         0.878              1.0         11.8
+
+## 40% of genes shifted (`high_isoform_shift`)
+
+           method  n_reps  fdp_0.1_mean  tpr_0.1_mean  fdp_0.05_mean  tpr_0.05_mean  auroc_mean  auprc_mean  null_p_lt_0.05_mean  null_iso_p_lt_0.01_mean  null_noniso_p_lt_0.01_mean  rmse_db_mean  any_fp_0.1_mean  fp_0.1_mean
+             dart       5         0.192         0.225          0.145          0.174       0.828       0.437                0.042                    0.041                       0.007         0.898              1.0         27.2
+       dart_indep       5         0.124         0.046          0.121          0.021       0.824       0.389                0.020                    0.017                       0.002         0.898              0.8          3.4
+      dart_wprior       5         0.194         0.210          0.130          0.162       0.822       0.420                0.043                    0.038                       0.008         0.915              1.0         25.4
+        dart_gene       5         0.516         0.290          0.471          0.238       0.814       0.313                0.067                    0.124                       0.015         0.951              1.0        157.8
+      dart_window       5         0.040         0.062          0.016          0.043       0.721       0.264                0.031                    0.004                       0.006         1.660              0.8          1.4
+    dart_deseq2eb       5         0.273         0.286          0.186          0.247       0.833       0.463                0.048                    0.048                       0.009         0.900              1.0         55.0
+        deseq2_ip       5         0.750         0.386          0.729          0.315       0.778       0.199                0.122                    0.250                       0.041         1.061              1.0        585.4
+         edger_ip       5         0.755         0.323          0.738          0.235       0.771       0.186                0.133                    0.254                       0.042         1.058              1.0        504.4
+       deseq2_int       5         0.010         0.031          0.012          0.017       0.745       0.285                0.026                    0.003                       0.004         1.248              0.2          0.2
+deseq2_int_paired       5         0.073         0.074          0.039          0.047       0.743       0.311                0.025                    0.003                       0.004         1.209              1.0          3.2
+        edger_int       5         0.000         0.002          0.000          0.000       0.737       0.247                0.033                    0.005                       0.006         1.393              0.0          0.0
+           dewseq       5         0.012         0.023          0.000          0.013       0.609       0.219                0.030                    0.005                       0.004         1.248              0.2          0.2
+      flipper_INg       5         0.538         0.258          0.466          0.196       0.809       0.301                0.081                    0.117                       0.021         0.852              1.0        155.4
+      flipper_INf       5         0.323         0.166          0.286          0.119       0.792       0.335                0.054                    0.035                       0.012         0.951              1.0         41.4
+
+## No shared lysate effect (`no_shared_lysate`)
+
+           method  n_reps  fdp_0.1_mean  tpr_0.1_mean  fdp_0.05_mean  tpr_0.05_mean  auroc_mean  auprc_mean  null_p_lt_0.05_mean  null_iso_p_lt_0.01_mean  null_noniso_p_lt_0.01_mean  rmse_db_mean  any_fp_0.1_mean  fp_0.1_mean
+             dart       5         0.187         0.291          0.124          0.233       0.842       0.503                0.048                    0.048                       0.009         0.825              1.0         38.4
+       dart_indep       5         0.188         0.289          0.119          0.231       0.842       0.503                0.048                    0.048                       0.009         0.825              1.0         38.2
+      dart_wprior       5         0.217         0.286          0.149          0.227       0.841       0.487                0.049                    0.053                       0.010         0.830              1.0         45.0
+        dart_gene       5         0.356         0.325          0.305          0.267       0.839       0.429                0.060                    0.126                       0.013         0.841              1.0        102.0
+      dart_window       5         0.113         0.096          0.074          0.069       0.715       0.294                0.037                    0.008                       0.007         1.651              1.0          7.0
+    dart_deseq2eb       5         0.187         0.305          0.124          0.252       0.846       0.517                0.044                    0.051                       0.009         0.825              1.0         40.4
+        deseq2_ip       5         0.683         0.459          0.657          0.397       0.823       0.289                0.107                    0.277                       0.047         0.946              1.0        558.4
+         edger_ip       5         0.685         0.417          0.645          0.336       0.820       0.281                0.125                    0.289                       0.050         0.938              1.0        514.0
+       deseq2_int       5         0.120         0.118          0.097          0.084       0.738       0.326                0.038                    0.012                       0.007         1.211              1.0          9.4
+deseq2_int_paired       5         0.103         0.088          0.038          0.060       0.737       0.321                0.024                    0.009                       0.004         1.189              1.0          5.6
+        edger_int       5         0.096         0.066          0.025          0.042       0.734       0.309                0.049                    0.014                       0.009         1.358              1.0          4.0
+           dewseq       5         0.128         0.098          0.056          0.076       0.614       0.250                0.040                    0.009                       0.007         1.211              1.0          8.4
+      flipper_INg       5         0.526         0.424          0.442          0.364       0.830       0.418                0.109                    0.167                       0.035         0.767              1.0        266.0
+      flipper_INf       5         0.329         0.289          0.243          0.235       0.802       0.417                0.075                    0.053                       0.020         0.895              1.0         80.4
+
+## Lognormal noise + outliers (`lognormal_outliers`)
+
+           method  n_reps  fdp_0.1_mean  tpr_0.1_mean  fdp_0.05_mean  tpr_0.05_mean  auroc_mean  auprc_mean  null_p_lt_0.05_mean  null_iso_p_lt_0.01_mean  null_noniso_p_lt_0.01_mean  rmse_db_mean  any_fp_0.1_mean  fp_0.1_mean
+             dart       5         0.201         0.228          0.150          0.173       0.827       0.453                0.050                    0.050                       0.009         0.938              1.0         31.6
+       dart_indep       5         0.103         0.044          0.111          0.023       0.820       0.396                0.025                    0.023                       0.003         0.938              0.8          3.0
+      dart_wprior       5         0.238         0.229          0.173          0.167       0.826       0.437                0.052                    0.059                       0.010         0.942              1.0         39.0
+        dart_gene       5         0.380         0.262          0.345          0.201       0.823       0.374                0.062                    0.125                       0.014         0.951              1.0         87.2
+      dart_window       5         0.081         0.055          0.088          0.029       0.706       0.257                0.035                    0.005                       0.006         1.707              1.0          2.4
+    dart_deseq2eb       5         0.256         0.292          0.183          0.230       0.832       0.472                0.052                    0.060                       0.011         0.936              1.0         53.2
+        deseq2_ip       5         0.686         0.368          0.659          0.292       0.785       0.240                0.108                    0.228                       0.042         1.057              1.0        441.6
+         edger_ip       5         0.708         0.302          0.678          0.203       0.777       0.215                0.126                    0.236                       0.048         1.051              1.0        406.0
+       deseq2_int       5         0.086         0.030          0.044          0.016       0.727       0.269                0.026                    0.006                       0.004         1.273              0.8          1.8
+deseq2_int_paired       5         0.088         0.064          0.065          0.045       0.731       0.306                0.023                    0.004                       0.004         1.174              1.0          3.2
+        edger_int       5         0.136         0.004          0.147          0.002       0.720       0.195                0.041                    0.012                       0.011         1.423              0.4          1.0
+           dewseq       5         0.065         0.031          0.043          0.019       0.613       0.223                0.028                    0.008                       0.004         1.273              0.6          1.0
+      flipper_INg       5         0.352         0.225          0.304          0.167       0.817       0.371                0.067                    0.116                       0.015         0.834              1.0         66.0
+      flipper_INf       5         0.221         0.138          0.160          0.100       0.785       0.365                0.051                    0.037                       0.010         0.993              1.0         21.2
+
+## Global null (n=3) (`null_baseline_n3`)
+
+           method  n_reps  fdp_0.1_mean  tpr_0.1_mean  fdp_0.05_mean  tpr_0.05_mean  auroc_mean  auprc_mean  null_p_lt_0.05_mean  null_iso_p_lt_0.01_mean  null_noniso_p_lt_0.01_mean  rmse_db_mean  any_fp_0.1_mean  fp_0.1_mean
+             dart       5           1.0           NaN            0.8            NaN         NaN         NaN                0.041                    0.051                       0.008           NaN              1.0          6.6
+       dart_indep       5           0.4           NaN            0.2            NaN         NaN         NaN                0.018                    0.022                       0.002           NaN              0.4          0.6
+      dart_wprior       5           1.0           NaN            1.0            NaN         NaN         NaN                0.042                    0.057                       0.008           NaN              1.0          9.0
+        dart_gene       5           1.0           NaN            1.0            NaN         NaN         NaN                0.050                    0.114                       0.011           NaN              1.0         43.0
+      dart_window       5           0.4           NaN            0.4            NaN         NaN         NaN                0.031                    0.007                       0.005           NaN              0.4          0.8
+    dart_deseq2eb       5           1.0           NaN            1.0            NaN         NaN         NaN                0.046                    0.053                       0.010           NaN              1.0         19.8
+        deseq2_ip       5           1.0           NaN            1.0            NaN         NaN         NaN                0.106                    0.234                       0.041           NaN              1.0        411.2
+         edger_ip       5           1.0           NaN            1.0            NaN         NaN         NaN                0.115                    0.240                       0.040           NaN              1.0        259.2
+       deseq2_int       5           0.2           NaN            0.2            NaN         NaN         NaN                0.025                    0.005                       0.003           NaN              0.2          0.2
+deseq2_int_paired       5           0.2           NaN            0.2            NaN         NaN         NaN                0.025                    0.006                       0.004           NaN              0.2          0.2
+        edger_int       5           0.0           NaN            0.0            NaN         NaN         NaN                0.033                    0.007                       0.005           NaN              0.0          0.0
+           dewseq       5           0.2           NaN            0.2            NaN         NaN         NaN                0.029                    0.004                       0.004           NaN              0.2          0.2
+      flipper_INg       5           1.0           NaN            1.0            NaN         NaN         NaN                0.062                    0.102                       0.015           NaN              1.0         30.2
+      flipper_INf       5           1.0           NaN            1.0            NaN         NaN         NaN                0.048                    0.037                       0.010           NaN              1.0          7.2
+
+## Global null (n=2) (`null_n2`)
+
+           method  n_reps  fdp_0.1_mean  tpr_0.1_mean  fdp_0.05_mean  tpr_0.05_mean  auroc_mean  auprc_mean  null_p_lt_0.05_mean  null_iso_p_lt_0.01_mean  null_noniso_p_lt_0.01_mean  rmse_db_mean  any_fp_0.1_mean  fp_0.1_mean
+             dart       5           1.0           NaN            0.4            NaN         NaN         NaN                0.035                    0.030                       0.007           NaN              1.0          2.8
+       dart_indep       5           0.0           NaN            0.0            NaN         NaN         NaN                0.015                    0.012                       0.002           NaN              0.0          0.0
+      dart_wprior       5           1.0           NaN            0.8            NaN         NaN         NaN                0.037                    0.034                       0.007           NaN              1.0          4.2
+        dart_gene       5           1.0           NaN            1.0            NaN         NaN         NaN                0.041                    0.067                       0.009           NaN              1.0         14.0
+      dart_window       5           0.2           NaN            0.0            NaN         NaN         NaN                0.027                    0.004                       0.004           NaN              0.2          0.2
+    dart_deseq2eb       5           1.0           NaN            1.0            NaN         NaN         NaN                0.035                    0.038                       0.008           NaN              1.0         14.0
+        deseq2_ip       5           1.0           NaN            1.0            NaN         NaN         NaN                0.080                    0.165                       0.029           NaN              1.0        220.0
+         edger_ip       5           1.0           NaN            1.0            NaN         NaN         NaN                0.105                    0.190                       0.032           NaN              1.0        126.4
+       deseq2_int       5           0.0           NaN            0.0            NaN         NaN         NaN                0.017                    0.004                       0.002           NaN              0.0          0.0
+deseq2_int_paired       5           0.2           NaN            0.2            NaN         NaN         NaN                0.018                    0.003                       0.003           NaN              0.2          0.2
+        edger_int       5           0.0           NaN            0.0            NaN         NaN         NaN                0.031                    0.007                       0.004           NaN              0.0          0.0
+           dewseq       5           0.0           NaN            0.0            NaN         NaN         NaN                0.021                    0.004                       0.002           NaN              0.0          0.0
+      flipper_INg       5           1.0           NaN            1.0            NaN         NaN         NaN                0.062                    0.080                       0.015           NaN              1.0         17.8
+      flipper_INf       5           0.4           NaN            0.4            NaN         NaN         NaN                0.045                    0.018                       0.010           NaN              0.4          1.8
+
+## Global null, 40% genes shifted (`null_high_isoform`)
+
+           method  n_reps  fdp_0.1_mean  tpr_0.1_mean  fdp_0.05_mean  tpr_0.05_mean  auroc_mean  auprc_mean  null_p_lt_0.05_mean  null_iso_p_lt_0.01_mean  null_noniso_p_lt_0.01_mean  rmse_db_mean  any_fp_0.1_mean  fp_0.1_mean
+             dart       5           1.0           NaN            1.0            NaN         NaN         NaN                0.042                    0.038                       0.008           NaN              1.0          8.8
+       dart_indep       5           0.8           NaN            0.6            NaN         NaN         NaN                0.020                    0.017                       0.002           NaN              0.8          1.2
+      dart_wprior       5           1.0           NaN            1.0            NaN         NaN         NaN                0.042                    0.039                       0.008           NaN              1.0          9.4
+        dart_gene       5           1.0           NaN            1.0            NaN         NaN         NaN                0.067                    0.120                       0.017           NaN              1.0        113.2
+      dart_window       5           0.8           NaN            0.2            NaN         NaN         NaN                0.032                    0.006                       0.006           NaN              0.8          1.2
+    dart_deseq2eb       5           1.0           NaN            1.0            NaN         NaN         NaN                0.048                    0.049                       0.010           NaN              1.0         24.2
+        deseq2_ip       5           1.0           NaN            1.0            NaN         NaN         NaN                0.123                    0.238                       0.046           NaN              1.0        558.2
+         edger_ip       5           1.0           NaN            1.0            NaN         NaN         NaN                0.132                    0.242                       0.045           NaN              1.0        445.2
+       deseq2_int       5           0.2           NaN            0.2            NaN         NaN         NaN                0.025                    0.005                       0.003           NaN              0.2          0.2
+deseq2_int_paired       5           0.2           NaN            0.2            NaN         NaN         NaN                0.025                    0.006                       0.004           NaN              0.2          0.2
+        edger_int       5           0.2           NaN            0.2            NaN         NaN         NaN                0.032                    0.005                       0.005           NaN              0.2          0.2
+           dewseq       5           0.2           NaN            0.2            NaN         NaN         NaN                0.029                    0.004                       0.004           NaN              0.2          0.2
+      flipper_INg       5           1.0           NaN            1.0            NaN         NaN         NaN                0.075                    0.110                       0.018           NaN              1.0         76.6
+      flipper_INf       5           1.0           NaN            1.0            NaN         NaN         NaN                0.050                    0.032                       0.011           NaN              1.0         16.6

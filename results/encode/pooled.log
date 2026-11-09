@@ -1,0 +1,5 @@
+loaded 5,776,804 windows, 709,009 features, 55,155 genes (1 s)
+pooled_K562_vs_HepG2             feat  20.9%  win  29.7%  (>1.4x: 36.6/44.8%)  FDR10 159203/234920  (441 s)
+pooled_null_K562                 feat   0.3%  win   0.4%  (>1.4x:  6.1/ 7.6%)  FDR10 9710/692  (501 s)
+pooled_null_HepG2                feat   0.7%  win   0.4%  (>1.4x:  1.8/ 0.8%)  FDR10 3237/2168  (563 s)
+DONE pooled
