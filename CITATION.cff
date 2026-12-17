@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software or the benchmark, please cite the article and this archive."
 title: "CLIP-DART-Claude: shift-check and a benchmark of differential eCLIP methods"
-version: 0.3.0
+version: 0.3.1
 date-released: 2026-12-17
 license: MIT
 authors:

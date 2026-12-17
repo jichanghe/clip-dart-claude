@@ -82,7 +82,7 @@ a = ax[1, 1]; a.set_xlim(-2, 65); a.set_xlabel("Calls in shifted features (%)");
 a = ax[1, 2]; seps(a); ci(a, U, "auroc_CAG_up", "lo95", "hi95")
 a.axvline(rawU, color="#6B6B6B", ls="--", lw=1); a.set_xlim(0.5, 0.63); a.set_xticks([0.50, 0.55, 0.60])
 a.set_xlabel("AUROC, CAG up vs UAG down"); a.set_title("U2AF1 S34F: coarser input best")
-for a, l in zip(ax.flat, "abcdef"):
-    a.text(-0.75 if l in "ad" else -0.08, 1.02, l, transform=a.transAxes, fontweight="bold", fontsize=9, ha="left", va="bottom")
+for a, l in zip(ax.flat, "ABCDEF"):
+    a.text(-0.75 if l in "AD" else -0.08, 1.02, l, transform=a.transAxes, fontweight="bold", fontsize=9, ha="left", va="bottom")
 fig.savefig(out)
 print("wrote", out)

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.1 (2026-12-17)
+- NAR figures: main Figures 1-5 and Supplementary Figures S1-S5, S7 as vector PDFs, Supplementary_Data.pdf
+  (figures, legends, Supplementary Notes 1-2) and Supplementary_Tables.xlsx, in `results/figures_nar/`.
+- `benchmark/figures/make_figures.py` redraws all of them from `results/` (needs a Flipper clone for S7).
+- `fig5.py`: upper-case panel letters (NAR style).
+- Not yet included: Supplementary Figure S6 (needs the PUF60 V5 window counts) and ENCODE accessions in Table 1.
+
 ## 0.3.0 (2026-12-17)
 - New independent-evidence analyses (`benchmark/perturbations/`, `results/ddx42/`, `results/u2af1_srsf2/`):
   DDX42 eCLIP under SF3B1-targeting compounds with an inactive-enantiomer near-null (GSE220185, GSE220845) and

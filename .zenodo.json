@@ -2,11 +2,27 @@
   "title": "CLIP-DART-Claude 0.3.0: shift-check and a benchmark of differential eCLIP methods (code and data)",
   "upload_type": "software",
   "description": "Code, window counts, per-method results and scoring tables for the article 'Input resolution, not the statistical test, determines differential eCLIP results'. Includes the shift-check input diagnostic, the CLIP-DART model, the simulator, the semi-synthetic benchmark, the PUF60 (GSE280898/GSE280899/GSE280897), NONO (GSE198212), ENCODE input, DDX42 (GSE220185/GSE220845) and U2AF1/SRSF2 (GSE164666) analyses, and the corrected GSE280898 sample sheet.",
-  "creators": [{"name": "Ji, Changhe", "affiliation": "Affiliation to add"}],
+  "creators": [
+    {
+      "name": "Ji, Changhe",
+      "affiliation": "Affiliation to add"
+    }
+  ],
   "license": "MIT",
-  "version": "0.3.0",
-  "keywords": ["eCLIP", "CLIP-seq", "RNA-binding protein", "differential binding", "input normalization", "benchmark"],
+  "version": "0.3.1",
+  "keywords": [
+    "eCLIP",
+    "CLIP-seq",
+    "RNA-binding protein",
+    "differential binding",
+    "input normalization",
+    "benchmark"
+  ],
   "related_identifiers": [
-    {"identifier": "https://github.com/TO-ADD/clip-dart-claude", "relation": "isSupplementTo", "scheme": "url"}
+    {
+      "identifier": "https://github.com/TO-ADD/clip-dart-claude",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ]
 }
