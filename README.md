@@ -1,5 +1,7 @@
 # CLIP-DART-Claude
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25362107.svg)](https://doi.org/10.5281/zenodo.25362107)
+
 **D**ecomposed, **A**daptive-**R**esolution **T**est for differential RNA-binding-protein (RBP) occupancy from eCLIP / CLIP-seq window counts.
 
 CLIP-DART tests, for every window, the change in IP signal *per unit of available substrate RNA* between two conditions:

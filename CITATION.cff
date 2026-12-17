@@ -10,9 +10,9 @@ authors:
     affiliation: "Affiliation to add"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.TO-ADD"
+    value: "10.5281/zenodo.25362107"
     description: "Zenodo archive (assigned on upload)"
-repository-code: "https://github.com/TO-ADD/clip-dart-claude"
+repository-code: "https://github.com/jichanghe/clip-dart-claude"
 keywords: [eCLIP, CLIP-seq, RNA-binding protein, differential binding, input normalization, benchmark]
 preferred-citation:
   type: article

@@ -20,7 +20,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/TO-ADD/clip-dart-claude",
+      "identifier": "https://github.com/jichanghe/clip-dart-claude",
       "relation": "isSupplementTo",
       "scheme": "url"
     }
