@@ -1,0 +1,13 @@
+dataset	SRSF2_P95L_vs_WT	SRSF2_P95L_vs_WT	U2AF1_S34F_vs_WT	U2AF1_S34F_vs_WT
+mode	mock_balanced	real	mock_balanced	real
+method				
+NB GLM (window)	3.0	0.0	0.0	2.0
+NB GLM (feature)	2.0	0.0	0.0	139.0
+NB GLM (gene)	1.0	0.0	0.0	251.0
+edgeR (window)	0.0	1.0	0.0	5.0
+DESeq2 (window)	2.0	0.0	0.0	18.0
+DEWSeq (window)	0.0	0.0	0.0	0.0
+Flipper INf (feature)	1.0	0.0	0.0	572.0
+Flipper INg (gene)	1.0	0.0	0.0	1304.0
+CLIP-DART v0.1	0.0	0.0	0.0	1605.0
+CLIP-DART v0.2	0.0	0.0	0.0	828.0

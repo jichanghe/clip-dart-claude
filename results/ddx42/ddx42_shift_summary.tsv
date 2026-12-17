@@ -1,0 +1,11 @@
+contrast	mode	level	n	frac_abs_gt_0.5	frac_abs_gt_1	frac_abs_gt_2	median_se
+WX-2-43 vs DMSO	real	feature	49907	0.15362	0.010336	0.00010019	0.4282
+WX-2-43 vs DMSO	real	window	106678	0.13918	0.012018	0.00029105	0.7191
+WX-2-23 vs WX-2-43	real	feature	43419	0.32344	0.082703	0.0045775	0.43262
+WX-2-23 vs WX-2-43	real	window	89296	0.10712	0.019007	0.0010572	0.73505
+PladB vs DMSO	real	feature	53510	0.49364	0.20146	0.018571	0.45803
+PladB vs DMSO	real	window	120705	0.24316	0.054708	0.0031176	0.76757
+WX-2-23 vs WX-2-43	mock_balanced	feature	43419	2.6872e-10	7.664e-20	2.0373e-36	0.57388
+WX-2-23 vs WX-2-43	mock_balanced	window	89296	0.00011147	7.4725e-05	2.9681e-05	0.70861
+PladB vs DMSO	mock_balanced	feature	53510	1.9419e-09	1.1771e-16	3.1289e-33	0.73148
+PladB vs DMSO	mock_balanced	window	120705	1.3102e-05	1.1057e-05	7.7943e-06	0.74029

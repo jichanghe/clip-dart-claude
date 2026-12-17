@@ -1,0 +1,12 @@
+method	input	calls	mock_calls	auroc_CAG_up	lo95	hi95	dec_rate_TAG	dec_rate_CAG	calls_in_shifted
+NB GLM (window)	window	2	0	0.5299	0.5056	0.5524	0	0	0
+NB GLM (feature)	feature	139	0	0.5746	0.552	0.5988	0	0	0
+NB GLM (gene)	gene	251	0	0.5914	0.5684	0.6127	0	0.001114	0.003984
+edgeR (window)	window	5	0	0.5313	0.5088	0.554	0	0	0
+DESeq2 (window)	window	18	0	0.5599	0.5374	0.581	0	0	0
+DEWSeq (window)	window	0	0	0.545	0.5238	0.5643	0	0	
+Flipper INf (feature)	feature	572	0	0.5771	0.5541	0.6011	0.001215	0.0003713	0.005245
+Flipper INg (gene)	gene	1304	0	0.5923	0.569	0.6141	0.003645	0.002599	0.004601
+CLIP-DART v0.1	adaptive	1605	0	0.5925	0.5696	0.6142	0.003645	0.003713	0.004361
+CLIP-DART v0.2	adaptive	828	0	0.593	0.57	0.6145	0.003645	0.002971	0.002415
+raw enrichment change (no test)				0.5345	0.5106	0.5579			

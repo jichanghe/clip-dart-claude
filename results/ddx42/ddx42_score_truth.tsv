@@ -1,0 +1,21 @@
+contrast	method	input	calls	mock_calls	auroc_abs	auroc_lo95	auroc_hi95	auroc_decrease	call_rate_skipped	call_rate_unchanged	nearnull_calls	calls_in_shifted_feature	nearnull_in_shifted
+WX-2-23_vs_WX-2-43	NB GLM (window)	window	85	0	0.4959	0.4781	0.514	0.5046	0	0	26	0.2118	0.1154
+WX-2-23_vs_WX-2-43	NB GLM (feature)	feature	317	0	0.5243	0.5055	0.5447	0.4962	0.008555	0.003015	43	0.2618	0.02326
+WX-2-23_vs_WX-2-43	NB GLM (gene)	gene	758	0	0.5098	0.4916	0.5292	0.4948	0.02091	0.009223	57	0.4723	0.1053
+WX-2-23_vs_WX-2-43	edgeR interaction (window)	window	107	0	0.501	0.483	0.5189	0.5101	0	0	40	0.2056	0.15
+WX-2-23_vs_WX-2-43	DESeq2 paired (window)	window	72	0	0.4968	0.4784	0.5158	0.5006	0.0009506	0	19	0.1944	0.05263
+WX-2-23_vs_WX-2-43	DEWSeq (window, one-sided)	window	49	0	0.4872	0.4714	0.5035	0.5128	0	0	8	0.1633	0
+WX-2-23_vs_WX-2-43	Flipper INf (feature)	feature	911	0	0.521	0.5019	0.5404	0.495	0.01236	0.006563	189	0.3019	0.04233
+WX-2-23_vs_WX-2-43	Flipper INg (gene)	gene	1965	0	0.5093	0.4904	0.528	0.4919	0.02852	0.01508	278	0.456	0.1259
+WX-2-23_vs_WX-2-43	CLIP-DART v0.1	adaptive	2050	0	0.5011	0.483	0.5193	0.4946	0.009506	0.01064	127	0.2829	0.06299
+WX-2-23_vs_WX-2-43	CLIP-DART v0.2	adaptive	0	0	0.5017	0.4838	0.5199	0.4952	0	0	0		
+PladB_vs_DMSO	NB GLM (window)	window	23	0	0.4988	0.485	0.5128	0.5252	0	0	26	0.1304	0.1154
+PladB_vs_DMSO	NB GLM (feature)	feature	600	0	0.5117	0.4982	0.5256	0.5029	0.01212	0.005758	43	0.44	0.02326
+PladB_vs_DMSO	NB GLM (gene)	gene	2319	0	0.4907	0.4764	0.5047	0.4925	0.03534	0.0219	57	0.6033	0.1053
+PladB_vs_DMSO	edgeR interaction (window)	window	104	0	0.5008	0.4864	0.5153	0.5254	0	0.0002258	40	0.3462	0.15
+PladB_vs_DMSO	DESeq2 paired (window)	window	51	0	0.4881	0.4738	0.5021	0.5124	0	0.0001129	19	0.2745	0.05263
+PladB_vs_DMSO	DEWSeq (window, one-sided)	window	21	0	0.484	0.4707	0.4957	0.516	0	0	8	0.2857	0
+PladB_vs_DMSO	Flipper INf (feature)	feature	1858	0	0.5085	0.4949	0.522	0.5044	0.02675	0.01705	189	0.4505	0.04233
+PladB_vs_DMSO	Flipper INg (gene)	gene	6825	0	0.4874	0.4727	0.5013	0.4929	0.06613	0.05115	278	0.5818	0.1259
+PladB_vs_DMSO	CLIP-DART v0.1	adaptive	360	0	0.4846	0.4716	0.4989	0.4926	0	0.001806	127	0.3222	0.06299
+PladB_vs_DMSO	CLIP-DART v0.2	adaptive	0	0	0.484	0.4709	0.4984	0.4924	0	0	0		

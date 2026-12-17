@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or the benchmark, please cite the article and this archive."
+title: "CLIP-DART-Claude: shift-check and a benchmark of differential eCLIP methods"
+version: 0.3.0
+date-released: 2026-12-17
+license: MIT
+authors:
+  - family-names: Ji
+    given-names: Changhe
+    affiliation: "Affiliation to add"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.TO-ADD"
+    description: "Zenodo archive (assigned on upload)"
+repository-code: "https://github.com/TO-ADD/clip-dart-claude"
+keywords: [eCLIP, CLIP-seq, RNA-binding protein, differential binding, input normalization, benchmark]
+preferred-citation:
+  type: article
+  title: "Input resolution, not the statistical test, determines differential eCLIP results"
+  authors:
+    - family-names: Ji
+      given-names: Changhe
+  status: submitted

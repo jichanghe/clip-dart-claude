@@ -17,6 +17,10 @@ This is the same estimand as the assay x condition interaction used by Flipper a
 
 See `docs/METHODS.md` for the full model, the derivations and the benchmark results, including where CLIP-DART does **not** control FDR.
 
+## Reproducing the manuscript
+
+The benchmark scripts are in `benchmark/` and the result tables in `results/`. The DDX42 and U2AF1/SRSF2 analyses (0.3.0) are described in `benchmark/perturbations/README.md`. Large inputs (window counts, per-method outputs) are in the Zenodo data archive that accompanies each release.
+
 ## Install
 
 ```bash

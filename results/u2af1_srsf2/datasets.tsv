@@ -1,0 +1,5 @@
+dataset	mode	tested_windows
+U2AF1 S34F vs WT	real	331929
+U2AF1 S34F vs WT	mock_balanced	331929
+SRSF2 P95L vs WT	real	100765
+SRSF2 P95L vs WT	mock_balanced	100765

@@ -1,0 +1,6 @@
+contrast	mode	tested_windows	pseudo_rows
+WX-2-43 vs DMSO	real	216388	74180
+WX-2-23 vs WX-2-43	real	190316	66300
+PladB vs DMSO	real	291888	89630
+WX-2-23 vs WX-2-43	mock_balanced	190316	66300
+PladB vs DMSO	mock_balanced	291888	89630

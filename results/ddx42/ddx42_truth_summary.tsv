@@ -1,0 +1,4 @@
+contrast	exons_skipped	exons_unchanged	windows_skipped	windows_unchanged	bound_skipped	bound_unchanged
+WX-2-43_vs_DMSO	904	136312	61	12295	43	8851
+WX-2-23_vs_WX-2-43	28276	96661	2054	9813	1052	5638
+PladB_vs_DMSO	29636	100093	3063	13011	1981	8857
