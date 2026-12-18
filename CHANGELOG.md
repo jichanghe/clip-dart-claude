@@ -13,7 +13,7 @@
   (figures, legends, Supplementary Notes 1-2) and Supplementary_Tables.xlsx, in `results/figures_nar/`.
 - `benchmark/figures/make_figures.py` redraws all of them from `results/` (needs a Flipper clone for S7).
 - `fig5.py`: upper-case panel letters (NAR style).
-- Not yet included: ENCODE accessions in Table 1 (S6 added in 0.3.2).
+- Supplementary Table 1 lists the ENCODE accessions (added after 0.3.2; manifest in benchmark/encode/manifest.tsv).
 
 ## 0.3.0 (2026-12-17)
 - New independent-evidence analyses (`benchmark/perturbations/`, `results/ddx42/`, `results/u2af1_srsf2/`):
