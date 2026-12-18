@@ -62,9 +62,10 @@ sh = pd.read_csv(R + "semisyn/shift_summary_py.tsv", sep="\t").set_index(["contr
 ea = pd.read_csv(R + "encode/encode_shift_all.tsv", sep="\t")
 enc = ea[ea.kind.isin(["pair", "null_K562", "null_HepG2"])].assign(g=lambda d: np.where(d.kind == "pair", "pair", "same"))
 LP = {k: json.load(open(R + f"puf60_l140p/shift_summary_{k}.json")) for k in ["real", "mock"]}
-# Fig 2A: validation values as reported in the manuscript (validation table not kept in the bundle); None = not recorded
-VAL = {("No shifts", "feature"): (0.0, None, None), ("No shifts", "window"): (0.0, 0.1, 6.4),
-       ("6% shifted", "feature"): (6.1, 6.0, None), ("6% shifted", "window"): (6.2, 4.9, 14.0)}
+# Fig 2A: shift-check validation on simulated input at real PUF60 depths (results/fig2a_validation.tsv, made by
+# benchmark/figures/fig2a_validation.py); values in %: (truth, shift-check, edgeR-based)
+_v = pd.read_csv(str(ROOT / "results") + "/fig2a_validation.tsv", sep="\t")
+VAL = {(("6% shifted" if r.scenario == "Shifted" else r.scenario), r.level): (r.truth * 100, r.shift_check * 100, r.edger_based * 100) for r in _v.itertuples()}
 fig = plt.figure(figsize=(7.0, 4.3))
 gs = fig.add_gridspec(2, 5, width_ratios=[1, 1, 0.38, 1, 1], wspace=0.08, hspace=0.75)
 cols = {("A", "feature"): gs[0, 0], ("A", "window"): gs[0, 1], ("B", "feature"): gs[0, 3], ("B", "window"): gs[0, 4],

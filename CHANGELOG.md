@@ -13,6 +13,8 @@
   (figures, legends, Supplementary Notes 1-2) and Supplementary_Tables.xlsx, in `results/figures_nar/`.
 - `benchmark/figures/make_figures.py` redraws all of them from `results/` (needs a Flipper clone for S7).
 - `fig5.py`: upper-case panel letters (NAR style).
+- Figure 2A: shift-check validation rerun on simulated input at real PUF60 depths (`benchmark/figures/fig2a_validation.py`,
+  `results/fig2a_validation.tsv`); all six values are now measured.
 - Supplementary Table 1 lists the ENCODE accessions (added after 0.3.2; manifest in benchmark/encode/manifest.tsv).
 
 ## 0.3.0 (2026-12-17)

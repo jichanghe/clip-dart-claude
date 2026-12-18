@@ -7,8 +7,8 @@ The steps are the analysis cells that drew the figures, in order: earlier drafts
 steps. The archived outputs are in `results/figures_nar/`; files redrawn here differ from them only in font, because
 the archived set used a house figure style.
 
-Figure 1A uses illustrative counts, not data. Figure 2A plots the shift-check validation values recorded in the
-manuscript; the validation run's own table was not kept and will be added when it is rerun.
+Figure 1A uses illustrative counts, not data. Figure 2A reads `results/fig2a_validation.tsv`, made by
+`fig2a_validation.py` from the PUF60 window counts (Zenodo data deposit).
 
 Supplementary Figure S6: `python3 s6_matrix.py COUNTS_DIR` merges the per-library GSE280899 window counts, then
 `python3 figS6.py COUNTS SAMPLESHEET WINDOWS SS3 SKIPPER_DIR OUT.pdf` draws the figure (see its docstring).
