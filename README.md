@@ -21,7 +21,7 @@ See `docs/METHODS.md` for the full model, the derivations and the benchmark resu
 
 ## Reproducing the manuscript
 
-The benchmark scripts are in `benchmark/` and the result tables in `results/`. The DDX42 and U2AF1/SRSF2 analyses (0.3.0) are described in `benchmark/perturbations/README.md`. Large inputs (window counts, per-method outputs) are in the Zenodo data archive that accompanies each release.
+The benchmark scripts are in `benchmark/` and the result tables in `results/`. The DDX42 and U2AF1/SRSF2 analyses (0.3.0) are described in `benchmark/perturbations/README.md`. Large inputs (window counts, per-method outputs) are in the Zenodo data deposit: https://doi.org/10.5281/zenodo.25392409.
 
 ## Install
 
