@@ -117,4 +117,4 @@ GSE280898 holds eCLIP of V5-tagged wild-type PUF60 and the L140P mutant expresse
 2. **The authors' own enriched-window tables.** The deposited Skipper table named "V5" matches the "V5 IP" runs (Spearman ρ = 0.62, against 0.27 for the "WT-PUF60-V5 IP" runs) and has the strongest 3′ splice-site signal of the three tables (42% of its 5,000 most enriched windows end 0–100 nt upstream of a 3′ splice site, against 12% for "WT-PUF60" and 6% for "L140P"), as the paper reports for wild-type PUF60. The "L140P" table matches the L140P runs (ρ = 0.63), which confirms the matching approach (Supplementary Figure S6C).
 3. **A complete design.** "V5 IN" (SRR31195362, SRR31195360) is then the wild-type arm's size-matched input, so each arm has its IP and input.
 
-All analyses use the corrected sample sheet (results/puf60_l140p/samplesheet_relabelled.tsv in the code archive). We have asked the depositors to confirm.
+All analyses use the corrected sample sheet (results/puf60_l140p/samplesheet_relabelled.tsv in the code archive).
